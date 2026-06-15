@@ -281,6 +281,27 @@ color:white;
 text-align:center;
 padding:25px;
 }
+.project{
+  transition:.3s;
+}
+
+.project:hover{
+  transform:translateY(-10px);
+}
+
+.project h3{
+  color:var(--primary);
+  margin-bottom:10px;
+}
+
+.project p{
+  line-height:1.8;
+  color:#64748b;
+}
+
+.dark .project p{
+  color:#cbd5e1;
+}
 
 .mobile{
 display:none;
@@ -369,10 +390,17 @@ Video Editing and Frontend Web Development.
 <div class="card">
 
 <p style="line-height:2;">
-My name is Visal Phan. I am a Product Designer and Frontend Web Developer.
-I specialize in creating professional product advertisements, social media graphics,
-brand identity designs and responsive websites.
-I enjoy transforming creative ideas into beautiful digital experiences.
+<p style="line-height:2;">
+  My name is Visal Phan. I am a Product Designer, Frontend Web Developer,
+  and Python Developer specializing in Telegram bot development.
+
+  I create professional product advertisements, social media graphics,
+  brand identity designs, responsive websites, automation tools,
+  and intelligent chatbot solutions.
+
+  I enjoy transforming creative ideas into beautiful digital experiences
+  and building software solutions that improve productivity.
+</p>
 </p>
 
 </div>
@@ -422,10 +450,12 @@ I enjoy transforming creative ideas into beautiful digital experiences.
 </section>
 
 <section id="skills">
+<div class="grid">
 
 <div class="container">
 
 <h2 class="section-title">Professional Skills</h2>
+
 
 <div class="grid">
 
@@ -472,6 +502,32 @@ I enjoy transforming creative ideas into beautiful digital experiences.
 <div class="skill-card">
 <img src="https://cdn.simpleicons.org/nodedotjs/339933" alt="Node.js" width="50">
 <h3>Node.js</h3>
+<div class="skill-card">
+  <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python">
+  <h3>Python</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram Bot API">
+  <h3>Telegram Bot API</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL">
+  <h3>MySQL</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.simpleicons.org/firebase/FFCA28" alt="Firebase">
+  <h3>Firebase</h3>
+</div>
+
+<div class="skill-card">
+  <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub">
+  <h3>Git & GitHub</h3>
+</div>
+
+</div>
 </div>
 
 </div>
@@ -503,6 +559,54 @@ I enjoy transforming creative ideas into beautiful digital experiences.
 <p>Responsive websites using HTML, CSS, JavaScript and React.</p>
 </div>
 
+<div class="project">
+  <h3>Telegram Customer Support Bot</h3>
+  <p>
+    Built a Python-based Telegram bot that automates customer support,
+    answers FAQs, and forwards messages to administrators in real time.
+  </p>
+</div>
+
+<div class="project">
+  <h3>E-Commerce Order Tracking Bot</h3>
+  <p>
+    Developed a Telegram bot that allows customers to check order status,
+    receive shipping notifications, and contact support instantly.
+  </p>
+</div>
+
+<div class="project">
+  <h3>Automated Content Posting Bot</h3>
+  <p>
+    Created a Telegram bot using Python to schedule and publish content
+    automatically across channels and groups.
+  </p>
+</div>
+
+<div class="project">
+  <h3>AI Chat Assistant Bot</h3>
+  <p>
+    Integrated AI APIs with Telegram to build an intelligent chatbot
+    capable of answering questions and generating content.
+  </p>
+</div>
+
+<div class="project">
+  <h3>Telegram File Management Bot</h3>
+  <p>
+    Built a secure bot for uploading, organizing, and sharing files with
+    cloud storage integration.
+  </p>
+</div>
+
+<div class="project">
+  <h3>Frontend Portfolio Website</h3>
+  <p>
+    Designed and developed responsive websites using HTML, CSS,
+    JavaScript, and React with modern UI/UX principles.
+  </p>
+</div>
+
 </div>
 
 </div>
@@ -524,6 +628,7 @@ I enjoy transforming creative ideas into beautiful digital experiences.
 <a href="https://www.facebook.com/share/18cEgcLtHx/?mibextid=wwXIfr"><i class="fab fa-facebook-f"></i></a>
 <a href="https://www.tiktok.com/@nhsalnghahh?_r=1&_t=ZS-97CsluUncQO"><i class="fab fa-tiktok"></i></a>
 <a href="https://t.me/nhsalnghahh"><i class="fab fa-telegram"></i></a>
+<a href="vvisalphan@gmail.com"><i class="fas fa-envelope"></i></a>
 
 </div>
 
@@ -543,11 +648,13 @@ function toggleTheme(){
 document.body.classList.toggle('dark');
 }
 
-const words=[
-"Product Designer",
-"Frontend Developer",
-"Graphic Designer",
-"Creative Editor"
+const words = [
+  "Product Designer",
+  "Frontend Developer",
+  "Python Developer",
+  "Telegram Bot Developer",
+  "Graphic Designer",
+  "Creative Editor"
 ];
 
 let i=0;
@@ -571,9 +678,9 @@ setTimeout(type,1200);
 return;
 }
 
-if(isDeleting && j===0){
-isDeleting=false;
-i=(i+1)%words.length;
+if (isDeleting && j === 0) {
+    isDeleting = false;
+    i = (i + 1) % words.length;
 }
 
 setTimeout(type,isDeleting?60:120);
